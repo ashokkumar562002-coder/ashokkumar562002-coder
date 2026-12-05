@@ -48,7 +48,7 @@ I specialize in CMS development, custom functionality, frontend development and 
 ### Programming Languages
 
 <!--START_SECTION:skills-->
-No public repository language data available yet.
+_No language data available yet. Add public repositories containing code._
 <!--END_SECTION:skills-->
 
 ### CMS & eCommerce Platforms
@@ -91,7 +91,7 @@ No public repository language data available yet.
 ## 🚀 Latest Projects
 
 <!--START_SECTION:projects-->
-No public projects available yet.
+_No public projects available yet. Your public repositories will appear here._
 <!--END_SECTION:projects-->
 
 ---
