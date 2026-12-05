@@ -17,14 +17,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update README
+      - name: Scan repositories and update profile
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('fs');
 
             const username = context.repo.owner;
-            const repoName = context.repo.repo;
+            const profileRepo = context.repo.repo;
 
             const repos = await github.paginate(
               github.rest.repos.listForUser,
@@ -37,80 +37,177 @@ jobs:
               }
             );
 
-            const projects = repos
-              .filter(repo =>
-                !repo.fork &&
-                !repo.archived &&
-                repo.name !== repoName
-              )
-              .slice(0, 5);
+            const publicRepos = repos.filter(repo =>
+              !repo.fork &&
+              !repo.archived &&
+              repo.name.toLowerCase() !== profileRepo.toLowerCase()
+            );
 
-            const languages = {};
+            const languageTotals = {};
+            const detectedPlatforms = new Set();
+            const detectedTools = new Set();
 
-            for (const repo of repos) {
-              if (repo.fork || repo.archived) continue;
+            const platforms = [
+              { name: 'WordPress', color: '21759B', keys: ['wordpress', 'wp'] },
+              { name: 'Shopify', color: '7AB55C', keys: ['shopify', 'liquid'] },
+              { name: 'Webflow', color: '4353FF', keys: ['webflow'] },
+              { name: 'WooCommerce', color: '96588A', keys: ['woocommerce'] },
+              { name: 'Drupal', color: '0678BE', keys: ['drupal'] },
+              { name: 'Wix', color: '000000', keys: ['wix'] },
+              { name: 'Neto / Maropost', color: '243B53', keys: ['neto', 'maropost'] },
+              { name: 'Shift4Shop', color: '263B80', keys: ['shift4shop'] }
+            ];
 
-              const data = await github.rest.repos.listLanguages({
+            const tools = [
+              { name: 'Git', color: 'F05032', keys: ['git'] },
+              { name: 'GitHub Actions', color: '2088FF', keys: ['github-actions'] },
+              { name: 'Figma', color: 'F24E1E', keys: ['figma'] },
+              { name: 'VS Code', color: '007ACC', keys: ['vscode', 'visual-studio-code'] }
+            ];
+
+            function makeBadge(name, color) {
+              const label = encodeURIComponent(name).replace(/-/g, '--');
+              return `![${name}](https://img.shields.io/badge/${label}-${color}?style=for-the-badge)`;
+            }
+
+            for (const repo of publicRepos) {
+              const languageResult = await github.rest.repos.listLanguages({
                 owner: username,
                 repo: repo.name
               });
 
-              for (const [lang, bytes] of Object.entries(data.data)) {
-                languages[lang] = (languages[lang] || 0) + bytes;
+              for (const [language, bytes] of Object.entries(languageResult.data)) {
+                languageTotals[language] = (languageTotals[language] || 0) + bytes;
+              }
+
+              let topics = [];
+
+              try {
+                const topicResult = await github.rest.repos.getAllTopics({
+                  owner: username,
+                  repo: repo.name
+                });
+
+                topics = topicResult.data.names || [];
+              } catch (error) {
+                core.warning(`Could not read topics for ${repo.name}`);
+              }
+
+              const metadata = [
+                repo.name,
+                repo.description || '',
+                ...topics
+              ].join(' ').toLowerCase();
+
+              for (const item of platforms) {
+                if (item.keys.some(key => metadata.includes(key))) {
+                  detectedPlatforms.add(item.name);
+                }
+              }
+
+              for (const item of tools) {
+                if (item.keys.some(key => topics.includes(key))) {
+                  detectedTools.add(item.name);
+                }
               }
             }
 
-            const topLanguages = Object.entries(languages)
+            const languageColors = {
+              PHP: '777BB4',
+              JavaScript: 'F7DF1E',
+              TypeScript: '3178C6',
+              HTML: 'E34F26',
+              CSS: '1572B6',
+              Python: '3776AB',
+              Java: 'ED8B00',
+              Ruby: 'CC342D',
+              Liquid: '7AB55C',
+              SQL: '4479A1',
+              Shell: '4EAA25'
+            };
+
+            const topLanguages = Object.entries(languageTotals)
               .sort((a, b) => b[1] - a[1])
-              .slice(0, 8);
+              .slice(0, 10);
 
-            const languageSection = topLanguages.length
-              ? topLanguages.map(([lang]) =>
-                  `![${lang}](https://img.shields.io/badge/${encodeURIComponent(lang)}-333?style=for-the-badge)`
+            const skillsSection = topLanguages.length
+              ? topLanguages.map(([name]) =>
+                  makeBadge(name, languageColors[name] || '555555')
                 ).join(' ')
-              : 'No public repository language data available yet.';
+              : '_No language data available yet. Add public repositories containing code._';
 
-            const projectSection = projects.length
-              ? projects.map(repo =>
-                  `- [**${repo.name}**](${repo.html_url}) — ${repo.description || 'No description provided.'}`
-                ).join('\n')
-              : 'No public projects available yet.';
+            const platformColors = {
+              'WordPress': '21759B',
+              'Shopify': '7AB55C',
+              'Webflow': '4353FF',
+              'WooCommerce': '96588A',
+              'Drupal': '0678BE',
+              'Wix': '000000',
+              'Neto / Maropost': '243B53',
+              'Shift4Shop': '263B80'
+            };
+
+            const platformsSection = [...detectedPlatforms].length
+              ? [...detectedPlatforms].map(name =>
+                  makeBadge(name, platformColors[name])
+                ).join(' ')
+              : '_Platforms will appear when detected in repository names, descriptions or topics._';
+
+            const toolsSection = [...detectedTools].length
+              ? [...detectedTools].map(name => {
+                  const item = tools.find(tool => tool.name === name);
+                  return makeBadge(name, item.color);
+                }).join(' ')
+              : '_Development tools will appear when added as repository topics._';
+
+            const latestProjects = publicRepos.slice(0, 5);
+
+            const projectsSection = latestProjects.length
+              ? latestProjects.map(repo => {
+                  const description = (repo.description || 'No description provided.')
+                    .replace(/\r?\n/g, ' ')
+                    .replace(/\|/g, '\\|');
+
+                  return `- [**${repo.name}**](${repo.html_url}) — ${description}`;
+                }).join('\n')
+              : '_No public projects available yet. Your public repositories will appear here._';
 
             const readmePath = 'README.md';
             let readme = fs.readFileSync(readmePath, 'utf8');
 
-            function replaceSection(content, start, end, replacement) {
-              const startTag = `<!--START_SECTION:${start}-->`;
-              const endTag = `<!--END_SECTION:${end}-->`;
+            function replaceSection(content, name, replacement) {
+              const startTag = `<!--START_SECTION:${name}-->`;
+              const endTag = `<!--END_SECTION:${name}-->`;
 
-              if (!content.includes(startTag) || !content.includes(endTag)) {
-                core.warning(`Markers missing for ${start}`);
+              const startIndex = content.indexOf(startTag);
+              const endIndex = content.indexOf(endTag);
+
+              if (startIndex === -1 || endIndex === -1 || endIndex < startIndex) {
+                core.warning(`Missing or invalid markers: ${name}`);
                 return content;
               }
 
-              const before = content.split(startTag)[0];
-              const after = content.split(endTag).slice(1).join(endTag);
-
-              return `${before}${startTag}\n${replacement}\n${endTag}${after}`;
+              return (
+                content.slice(0, startIndex + startTag.length) +
+                '\n' + replacement + '\n' +
+                content.slice(endIndex)
+              );
             }
 
-            readme = replaceSection(
-              readme,
-              'skills',
-              'skills',
-              languageSection
-            );
-
-            readme = replaceSection(
-              readme,
-              'projects',
-              'projects',
-              projectSection
-            );
+            readme = replaceSection(readme, 'skills', skillsSection);
+            readme = replaceSection(readme, 'platforms', platformsSection);
+            readme = replaceSection(readme, 'tools', toolsSection);
+            readme = replaceSection(readme, 'projects', projectsSection);
 
             fs.writeFileSync(readmePath, readme);
-      - name: Commit changes
+
+            core.info(`Scanned ${publicRepos.length} public repositories.`);
+            core.info(`Detected ${topLanguages.length} programming languages.`);
+            core.info(`Detected ${detectedPlatforms.size} CMS platforms.`);
+            core.info(`Detected ${latestProjects.length} projects.`);
+
+      - name: Commit profile updates
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update GitHub profile"
+          commit_message: "chore: automatically update GitHub profile"
           file_pattern: README.md
