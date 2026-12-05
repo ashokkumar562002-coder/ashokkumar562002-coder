@@ -1,23 +1,27 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:10b981&height=200&section=header&text=Ashok%20Sharma&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:064e3b,100:10b981&text=ASHOK%20SHARMA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CMS%20SPECIALIST&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
-  <h2>Hi 👋, I'm Ashok Sharma</h2>
+<br/>
 
-  <h3>Software Developer | WordPress • Shopify • Webflow</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Experiences;WordPress+%7C+Shopify+%7C+Webflow;PHP+%7C+JavaScript+%7C+MySQL;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
 
-  <p>
-    Building modern, scalable and user-friendly web experiences.
-  </p>
+<br/>
 
-  <p>
-    <a href="https://ashoksharma.42web.io/">Portfolio</a> •
-    <a href="https://www.linkedin.com/in/ashok-sharma-963503359/">LinkedIn</a> •
-    <a href="https://www.instagram.com/ashoksharma07_/">Instagram</a>
-  </p>
+<a href="https://ashoksharma.42web.io/">
+<img src="https://img.shields.io/badge/PORTFOLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/ashok-sharma-963503359/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:ashokkumar562002@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=WordPress+%26+Shopify+Developer;Webflow+%26+CMS+Specialist;PHP+%7C+JavaScript+%7C+React+%7C+Node.js;Always+Learning+New+Technologies" alt="Typing SVG" />
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ashokkumar562002-coder&label=PROFILE%20VIEWS&color=10b981&style=flat-square" />
 
 </div>
 
@@ -25,53 +29,124 @@
 
 ## 👨‍💻 About Me
 
-- 💻 Software Developer passionate about building web applications and websites.
-- 🌐 Specializing in WordPress, Shopify and Webflow.
-- ⚙️ Working with PHP, JavaScript, MySQL and modern web technologies.
-- 🚀 Focused on performance, responsive layouts and user experience.
-- 📚 Continuously learning and improving my development skills.
-- 🎯 Interested in building practical solutions that solve real problems.
+I'm a Software Developer focused on building modern websites, eCommerce experiences and scalable web solutions.
+
+My work mainly revolves around CMS development, custom functionality, frontend development and improving website performance.
+
+- 🌐 Specialized in WordPress, Shopify and Webflow development.
+- ⚙️ Experienced with PHP, JavaScript, MySQL, HTML and CSS.
+- 🛒 Building and customizing eCommerce experiences.
+- 🚀 Focused on performance, responsive development and clean code.
+- 🧠 Continuously learning new technologies and development practices.
+- 🔍 Interested in solving real-world problems through technology.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Technology Stack
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,jquery,react" />
-</p>
+### Frontend Development
 
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=php,nodejs,mysql" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,jquery,react" />
+</div>
 
-### CMS & Platforms
+### Backend Development
 
-<p>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wix-000000?style=for-the-badge&logo=wix&logoColor=white" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=php,nodejs,mysql" />
+</div>
 
-### Tools
+### CMS & eCommerce Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+<img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
+<img src="https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white" />
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
+<img src="https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white" />
+<img src="https://img.shields.io/badge/Wix-000000?style=for-the-badge&logo=wix&logoColor=white" />
+<img src="https://img.shields.io/badge/Neto%20%2F%20Maropost-243B53?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Shift4Shop-263B80?style=for-the-badge" />
 </p>
+
+### Development Tools
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## 💡 What I Work On
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌐 CMS Development
+
+- WordPress development
+- Custom themes
+- WooCommerce
+- Elementor & Divi
+- ACF and custom fields
+
+</td>
+<td width="50%">
+
+### 🛍️ eCommerce Development
+
+- Shopify development
+- Liquid customization
+- Store optimization
+- Product page development
+- Responsive storefronts
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ⚡ Frontend Development
+
+- HTML & CSS
+- JavaScript & jQuery
+- Responsive interfaces
+- UI implementation
+- Performance optimization
+
+</td>
+<td width="50%">
+
+### 🔧 Backend Development
+
+- PHP
+- MySQL
+- Database operations
+- Custom functionality
+- Server-side development
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Overview
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=ashokkumar562002-coder&show_icons=true&theme=dark&bg_color=020617&title_color=10b981&icon_color=10b981&text_color=ffffff&hide_border=true" height="180" />
+<a href="https://github.com/ashokkumar562002-coder?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-10B981?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashokkumar562002-coder&layout=compact&theme=dark&bg_color=020617&title_color=10b981&text_color=ffffff&hide_border=true" height="180" />
+<a href="https://github.com/ashokkumar562002-coder?tab=stars">
+<img src="https://img.shields.io/badge/Stars-My%20Interests-020617?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/ashokkumar562002-coder?tab=followers">
+<img src="https://img.shields.io/github/followers/ashokkumar562002-coder?style=for-the-badge&logo=github&label=Followers&color=10b981" />
+</a>
 
 </div>
 
@@ -81,50 +156,46 @@
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=ashokkumar562002-coder&theme=dark&background=020617&ring=10b981&fire=10b981&currStreakLabel=10b981&hide_border=true" width="80%" />
+<img src="https://streak-stats.demolab.com?user=ashokkumar562002-coder&theme=dark&background=020617&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=ffffff&dates=94a3b8&hide_border=true" width="85%" />
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## 🎯 Current Focus
 
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashokkumar562002-coder&bg_color=020617&color=10b981&line=10b981&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-  <a href="https://ashoksharma.42web.io/">
-    <img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=google-chrome&logoColor=10b981" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/ashok-sharma-963503359/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://www.instagram.com/ashoksharma07_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-
-  <a href="mailto:ashokkumar562002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-</div>
+- Improving PHP and object-oriented programming skills.
+- Building better eCommerce experiences.
+- Exploring modern JavaScript development.
+- Writing maintainable and reusable code.
+- Learning and experimenting with new technologies.
 
 ---
 
+## 🤝 Let's Connect
+
 <div align="center">
 
-  ### 💚 Thanks for visiting my profile!
+<a href="https://ashoksharma.42web.io/">
+<img src="https://img.shields.io/badge/Website-Visit%20Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:064e3b,100:020617&height=100&section=footer" width="100%" />
+<a href="https://www.linkedin.com/in/ashok-sharma-963503359/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/ashoksharma07_/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="mailto:ashokkumar562002@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Building. Learning. Improving. Repeating.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:10b981,50:064e3b,100:020617&section=footer" width="100%" />
 
 </div>
