@@ -48,7 +48,7 @@ I specialize in CMS development, custom functionality, frontend development and 
 ### Programming Languages
 
 <!--START_SECTION:skills-->
-_Automatically detected from my public GitHub repositories._
+No public repository language data available yet.
 <!--END_SECTION:skills-->
 
 ### CMS & eCommerce Platforms
@@ -91,7 +91,7 @@ _Automatically detected from my public GitHub repositories._
 ## 🚀 Latest Projects
 
 <!--START_SECTION:projects-->
-_Latest public repositories will automatically appear here._
+No public projects available yet.
 <!--END_SECTION:projects-->
 
 ---
