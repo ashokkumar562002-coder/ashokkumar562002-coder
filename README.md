@@ -1,19 +1,20 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:064e3b,100:10b981&text=ASHOK%20SHARMA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CMS%20SPECIALIST&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
+<h1>ASHOK SHARMA</h1>
 
-<br/>
+<h3>Software Developer | WordPress | Shopify | Webflow</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Experiences;WordPress+%7C+Shopify+%7C+Webflow;PHP+%7C+JavaScript+%7C+MySQL;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
-
-<br/>
+<p>Building modern websites, eCommerce experiences and scalable digital solutions.</p>
 
 <a href="https://ashoksharma.42web.io/">
 <img src="https://img.shields.io/badge/PORTFOLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/ashok-sharma-963503359/">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/ashoksharma07_/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 <a href="mailto:ashokkumar562002@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -31,30 +32,24 @@
 
 I'm a Software Developer focused on building modern websites, eCommerce experiences and scalable web solutions.
 
-My work mainly revolves around CMS development, custom functionality, frontend development and improving website performance.
+I specialize in CMS development, custom functionality, frontend development and website optimization.
 
-- 🌐 Specialized in WordPress, Shopify and Webflow development.
-- ⚙️ Experienced with PHP, JavaScript, MySQL, HTML and CSS.
-- 🛒 Building and customizing eCommerce experiences.
-- 🚀 Focused on performance, responsive development and clean code.
-- 🧠 Continuously learning new technologies and development practices.
-- 🔍 Interested in solving real-world problems through technology.
+- 🌐 WordPress, Shopify and Webflow development
+- ⚙️ PHP, JavaScript, MySQL, HTML and CSS
+- 🛒 eCommerce development and storefront customization
+- 🚀 Responsive development and website performance
+- 🧠 Continuously learning and exploring new technologies
+- 🎯 Focused on practical solutions and clean, maintainable code
 
 ---
 
 ## 🧰 Technology Stack
 
-### Frontend Development
+### Programming Languages
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,jquery,react" />
-</div>
-
-### Backend Development
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=php,nodejs,mysql" />
-</div>
+<!--START_SECTION:skills-->
+_Automatically detected from my public GitHub repositories._
+<!--END_SECTION:skills-->
 
 ### CMS & eCommerce Platforms
 
@@ -71,92 +66,41 @@ My work mainly revolves around CMS development, custom functionality, frontend d
 
 ### Development Tools
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</div>
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
 
 ---
 
 ## 💡 What I Work On
 
-<table>
-<tr>
-<td width="50%">
-
-### 🌐 CMS Development
-
-- WordPress development
-- Custom themes
-- WooCommerce
-- Elementor & Divi
-- ACF and custom fields
-
-</td>
-<td width="50%">
-
-### 🛍️ eCommerce Development
-
-- Shopify development
-- Liquid customization
-- Store optimization
-- Product page development
-- Responsive storefronts
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ⚡ Frontend Development
-
-- HTML & CSS
-- JavaScript & jQuery
-- Responsive interfaces
-- UI implementation
-- Performance optimization
-
-</td>
-<td width="50%">
-
-### 🔧 Backend Development
-
-- PHP
-- MySQL
-- Database operations
-- Custom functionality
-- Server-side development
-
-</td>
-</tr>
-</table>
+| Area | Technologies & Work |
+|---|---|
+| CMS Development | WordPress, WooCommerce, Drupal |
+| eCommerce | Shopify, Liquid, Neto, Shift4Shop |
+| Frontend | HTML, CSS, JavaScript, jQuery, React |
+| Backend | PHP, MySQL, Node.js |
+| Customization | Themes, custom functionality, responsive layouts |
+| Optimization | Website speed, usability and performance |
 
 ---
 
-## 📊 GitHub Overview
+## 🚀 Latest Projects
 
-<div align="center">
-
-<a href="https://github.com/ashokkumar562002-coder?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-10B981?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://github.com/ashokkumar562002-coder?tab=stars">
-<img src="https://img.shields.io/badge/Stars-My%20Interests-020617?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://github.com/ashokkumar562002-coder?tab=followers">
-<img src="https://img.shields.io/github/followers/ashokkumar562002-coder?style=for-the-badge&logo=github&label=Followers&color=10b981" />
-</a>
-
-</div>
+<!--START_SECTION:projects-->
+_Latest public repositories will automatically appear here._
+<!--END_SECTION:projects-->
 
 ---
 
-## 🔥 Contribution Streak
+## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ashokkumar562002-coder&theme=dark&background=020617&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=ffffff&dates=94a3b8&hide_border=true" width="85%" />
+<img src="https://streak-stats.demolab.com?user=ashokkumar562002-coder&theme=dark&background=020617&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=ffffff&dates=94a3b8&hide_border=true" width="85%" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -164,20 +108,20 @@ My work mainly revolves around CMS development, custom functionality, frontend d
 
 ## 🎯 Current Focus
 
-- Improving PHP and object-oriented programming skills.
-- Building better eCommerce experiences.
-- Exploring modern JavaScript development.
-- Writing maintainable and reusable code.
-- Learning and experimenting with new technologies.
+- Improving PHP and Object-Oriented Programming
+- Building better eCommerce experiences
+- Exploring modern JavaScript development
+- Writing reusable and maintainable code
+- Learning new technologies through practical projects
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://ashoksharma.42web.io/">
-<img src="https://img.shields.io/badge/Website-Visit%20Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Website-Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/ashok-sharma-963503359/">
@@ -189,13 +133,11 @@ My work mainly revolves around CMS development, custom functionality, frontend d
 </a>
 
 <a href="mailto:ashokkumar562002@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**Building. Learning. Improving. Repeating.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:10b981,50:064e3b,100:020617&section=footer" width="100%" />
+**Building. Learning. Improving.**
 
 </div>
