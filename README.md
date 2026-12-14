@@ -91,7 +91,7 @@ _No language data available yet. Add public repositories containing code._
 ## 🚀 Latest Projects
 
 <!--START_SECTION:projects-->
-_No public projects available yet. Your public repositories will appear here._
+- [**Chrome-extension-to-download-all-page-images-videos-in-ZIP**](https://github.com/ashokkumar562002-coder/Chrome-extension-to-download-all-page-images-videos-in-ZIP) — Download all images & videos from any webpage as single files or ZIP — by Ashok Sharma
 <!--END_SECTION:projects-->
 
 ---
