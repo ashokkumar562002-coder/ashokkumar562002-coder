@@ -48,7 +48,7 @@ I specialize in CMS development, custom functionality, frontend development and 
 ### Programming Languages
 
 <!--START_SECTION:skills-->
-_No language data available yet. Add public repositories containing code._
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge)
 <!--END_SECTION:skills-->
 
 ### CMS & eCommerce Platforms
@@ -65,7 +65,7 @@ _No language data available yet. Add public repositories containing code._
 </p>
 
 <!--START_SECTION:platforms-->
-_WordPress, Shopify, Webflow and other platforms will be detected from public repository metadata._
+_Platforms will appear when detected in repository names, descriptions or topics._
 <!--END_SECTION:platforms-->
 
 ### Development Tools
@@ -78,7 +78,7 @@ _WordPress, Shopify, Webflow and other platforms will be detected from public re
 </p>
 
 <!--START_SECTION:tools-->
-_Git, GitHub Actions, Figma and development tools will be detected from public repository topics._
+_Development tools will appear when added as repository topics._
 <!--END_SECTION:tools-->
 
 ---
@@ -99,6 +99,7 @@ _Git, GitHub Actions, Figma and development tools will be detected from public r
 ## 🚀 Latest Projects
 
 <!--START_SECTION:projects-->
+- [**csv-viewer-editor**](https://github.com/ashokkumar562002-coder/csv-viewer-editor) — A free online CSV Viewer & Editor to upload, view, search, sort, edit, and export CSV files as CSV or JSON directly in your browser. No signup or file upload to a server required.
 - [**Chrome-extension-to-download-all-page-images-videos-in-ZIP**](https://github.com/ashokkumar562002-coder/Chrome-extension-to-download-all-page-images-videos-in-ZIP) — Download all images & videos from any webpage as single files or ZIP — by Ashok Sharma
 <!--END_SECTION:projects-->
 
