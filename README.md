@@ -64,6 +64,10 @@ _No language data available yet. Add public repositories containing code._
 <img src="https://img.shields.io/badge/Shift4Shop-263B80?style=for-the-badge" />
 </p>
 
+<!--START_SECTION:platforms-->
+_WordPress, Shopify, Webflow and other platforms will be detected from public repository metadata._
+<!--END_SECTION:platforms-->
+
 ### Development Tools
 
 <p>
@@ -72,6 +76,10 @@ _No language data available yet. Add public repositories containing code._
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
+
+<!--START_SECTION:tools-->
+_Git, GitHub Actions, Figma and development tools will be detected from public repository topics._
+<!--END_SECTION:tools-->
 
 ---
 
