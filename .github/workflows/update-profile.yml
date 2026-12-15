@@ -3,8 +3,10 @@ name: Update GitHub Profile
 
 on:
   schedule:
-    - cron: "0 0 * * 1"
+    - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
@@ -71,13 +73,17 @@ jobs:
             }
 
             for (const repo of publicRepos) {
-              const languageResult = await github.rest.repos.listLanguages({
-                owner: username,
-                repo: repo.name
-              });
+              try {
+                const languageResult = await github.rest.repos.listLanguages({
+                  owner: username,
+                  repo: repo.name
+                });
 
-              for (const [language, bytes] of Object.entries(languageResult.data)) {
-                languageTotals[language] = (languageTotals[language] || 0) + bytes;
+                for (const [language, bytes] of Object.entries(languageResult.data || {})) {
+                  languageTotals[language] = (languageTotals[language] || 0) + bytes;
+                }
+              } catch (error) {
+                core.warning(`Could not read language data for ${repo.name}: ${error.message}`);
               }
 
               let topics = [];
@@ -130,11 +136,14 @@ jobs:
               .sort((a, b) => b[1] - a[1])
               .slice(0, 10);
 
+            const fallbackLanguages = ['PHP', 'JavaScript', 'HTML', 'CSS', 'Liquid', 'SQL'];
             const skillsSection = topLanguages.length
               ? topLanguages.map(([name]) =>
                   makeBadge(name, languageColors[name] || '555555')
                 ).join(' ')
-              : '_No language data available yet. Add public repositories containing code._';
+              : fallbackLanguages.map(name =>
+                  makeBadge(name, languageColors[name] || '555555')
+                ).join(' ') + '\n\n_Language statistics will update automatically when GitHub detects source code in your public repositories._';
 
             const platformColors = {
               'WordPress': '21759B',
