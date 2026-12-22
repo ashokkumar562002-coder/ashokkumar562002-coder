@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Compressor</title>
+<style>
+  :root{--blue:#2563eb;--ink:#111827;--muted:#6b7280;--line:#e5e7eb}
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,sans-serif;background:#f4f6fb;color:var(--ink);line-height:1.5;min-height:100vh;display:flex;flex-direction:column}
+  .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 16px}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:14px;padding-bottom:14px}
+  .logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
+  .logo span{color:var(--blue)}
+  nav{display:flex;gap:4px}
+  nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:8px 10px}
+  nav a:hover{color:var(--blue)}
+  .hero{background:linear-gradient(135deg,#1d4ed8,#7c3aed);color:#fff;text-align:center;padding:40px 0 72px}
+  h1{font-size:clamp(26px,6vw,40px);line-height:1.2;margin-bottom:8px}
+  main{flex:1}
+  .card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 8px 30px #1118271a;margin-top:-44px}
+  #drop{display:block;border:2px dashed #93a3c7;border-radius:12px;padding:40px 16px;text-align:center;cursor:pointer;font-weight:600}
+  #drop.over,#drop:hover,#drop:focus-within{border-color:var(--blue);background:#eef4ff}
+  #file{position:absolute;opacity:0;width:1px;height:1px}
+  .controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:20px}
+  .controls label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+  input[type=range]{width:100%;min-height:44px;accent-color:var(--blue)}
+  select,input[type=number]{width:100%;min-height:44px;padding:8px;font-size:16px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  #pdf{width:100%;min-height:48px;margin-top:16px;border:0;border-radius:8px;background:var(--ink);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  #pdf:disabled{opacity:.4;cursor:not-allowed}
+  #list{margin-top:16px}
+  .item{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+  .item img{width:56px;height:56px;object-fit:cover;border-radius:8px}
+  .info{flex:1;min-width:0;overflow-wrap:anywhere;font-size:14px}
+  .item a{background:var(--blue);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-size:14px;text-align:center}
+  h2{font-size:20px;margin:36px 0 12px}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .features div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14px;color:var(--muted)}
+  .features b{display:block;color:var(--ink);font-size:16px}
+  footer{background:var(--ink);color:#9ca3af;text-align:center;font-size:14px;padding:24px 0;margin-top:40px}
+  nav{flex-wrap:wrap;justify-content:center}
+  nav a[aria-current]{color:var(--blue);font-weight:700}
+  [hidden]{display:none!important}
+  body:not(.to-pdf) #pdf,.to-pdf .format,.to-pdf .item a{display:none}
+  #features,#privacy{padding-top:8px}
+  footer a{color:#fff;text-decoration:none;display:inline-block;padding:8px 10px}
+  @media (max-width:600px){
+    header .wrap{justify-content:center}
+    .controls,.features{grid-template-columns:1fr}
+    .card{padding:14px}
+    .item a{width:100%}
+  }
+</style>
+</head>
+<body>
+<header id="home"><div class="wrap">
+  <a class="logo" href="#compress">Image<span>Compressor</span></a>
+  <nav><a href="#compress">Compress</a><a href="#to-pdf">Image to PDF</a><a href="#features">Features</a><a href="#privacy">Privacy</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1 id="title">Make your images smaller</h1>
+  <p>Your images are compressed right in your browser. Nothing is uploaded.</p>
+</div></div>
+
+<main class="wrap">
+<section class="card" id="tool">
+<label id="drop">
+  Drop images here or click to choose
+  <input id="file" type="file" accept="image/*" multiple>
+</label>
+
+<div class="controls">
+  <label><span>Quality: <b id="qv">75</b>%</span>
+    <input id="quality" type="range" min="10" max="100" value="75">
+  </label>
+  <label class="format">Format
+    <select id="format">
+      <option value="image/jpeg">JPG</option>
+      <option value="image/webp">WebP</option>
+    </select>
+  </label>
+  <label>Max width (px)
+    <input id="maxw" type="number" min="1" placeholder="original">
+  </label>
+</div>
+<button id="pdf" type="button" disabled>Download all as PDF</button>
+</section>
+
+<div id="list" aria-live="polite"></div>
+
+<section id="features">
+  <div class="features">
+    <div><b>Private</b>Your files stay on your device.</div>
+    <div><b>Batch</b>Compress several images at once.</div>
+    <div><b>Flexible</b>Choose quality, format and width.</div>
+  </div>
+</section>
+<section id="privacy">
+  <p>Your images never leave your device. All processing happens in your browser.</p>
+</section>
+</main>
+
+<footer><div class="wrap"><p><a href="#compress">Compress</a> <a href="#to-pdf">Image to PDF</a> <a href="#features">Features</a> <a href="#privacy">Privacy</a></p>&copy; <span id="year"></span> Image Compressor</div></footer>
+
+<script>
+const $ = id => document.getElementById(id);
+let files = [], urls = [], run = 0;
+
+const kb = b => b < 1048576 ? (b / 1024).toFixed(1) + ' KB' : (b / 1048576).toFixed(2) + ' MB';
+
+async function compress(file, type = $('format').value) {
+  const bmp = await createImageBitmap(file);
+  const maxw = parseInt($('maxw').value, 10);
+  const scale = maxw > 0 && bmp.width > maxw ? maxw / bmp.width : 1;
+  const c = document.createElement('canvas');
+  c.width = Math.round(bmp.width * scale);
+  c.height = Math.max(1, Math.round(bmp.height * scale));
+  const ctx = c.getContext('2d');
+  if (type === 'image/jpeg') { ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height); }
+  ctx.drawImage(bmp, 0, 0, c.width, c.height);
+  bmp.close();
+  const blob = await new Promise(r => c.toBlob(r, type, $('quality').value / 100));
+  if (!blob) throw new Error('failed');
+  return blob;
+}
+
+function link(blob, name) {
+  const url = URL.createObjectURL(blob);
+  urls.push(url);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  a.textContent = 'Download';
+  return a;
+}
+
+async function render() {
+  const mine = ++run;
+  urls.forEach(URL.revokeObjectURL);
+  urls = [];
+  $('list').textContent = '';
+  for (const file of files) {
+    const row = document.createElement('div');
+    row.className = 'item';
+    const info = document.createElement('div');
+    info.className = 'info';
+    try {
+      const blob = await compress(file);
+      if (mine !== run) return;
+      const smaller = blob.size < file.size;
+      const ext = blob.type.split('/')[1].replace('jpeg', 'jpg');
+      const name = file.name.replace(/\.[^.]+$/, '') + '-compressed.' + ext;
+      const a = link(blob, name);
+      const img = document.createElement('img');
+      img.src = a.href;
+      img.alt = '';
+      const change = Math.round(Math.abs(1 - blob.size / file.size) * 100);
+      info.textContent = `${file.name}: ${kb(file.size)} → ${kb(blob.size)} (${change}% ${smaller ? 'smaller' : 'larger, try a lower quality'})`;
+      row.append(img, info, a);
+    } catch {
+      if (mine !== run) return;
+      info.textContent = `${file.name}: could not open this image`;
+      row.append(info);
+    }
+    $('list').append(row);
+  }
+}
+
+// One page per image, each JPEG embedded as is
+async function makePdf() {
+  $('pdf').disabled = true;
+  const enc = new TextEncoder(), parts = [], offsets = [], pages = [];
+  let size = 0, n = 2;
+  const put = x => { const d = typeof x === 'string' ? enc.encode(x) : x; parts.push(d); size += d.byteLength ?? d.size; };
+  const obj = (id, ...body) => { offsets[id] = size; put(id + ' 0 obj\n'); body.forEach(put); put('\nendobj\n'); };
+  put('%PDF-1.4\n');
+  for (const file of files) {
+    let jpg;
+    try { jpg = await compress(file, 'image/jpeg'); } catch { continue; }
+    const bmp = await createImageBitmap(jpg), w = bmp.width, h = bmp.height;
+    bmp.close();
+    // fit the page inside A4 width
+    const pw = Math.min(w, 595), ph = +(h * pw / w).toFixed(2);
+    const img = ++n, content = ++n, page = ++n;
+    obj(img, `<< /Type /XObject /Subtype /Image /Width ${w} /Height ${h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpg.size} >>\nstream\n`, jpg, '\nendstream');
+    const draw = `q ${pw} 0 0 ${ph} 0 0 cm /I Do Q`;
+    obj(content, `<< /Length ${draw.length} >>\nstream\n${draw}\nendstream`);
+    obj(page, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pw} ${ph}] /Resources << /XObject << /I ${img} 0 R >> >> /Contents ${content} 0 R >>`);
+    pages.push(page + ' 0 R');
+  }
+  if (pages.length) {
+    obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+    obj(2, `<< /Type /Pages /Kids [${pages.join(' ')}] /Count ${pages.length} >>`);
+    const xref = size;
+    put(`xref\n0 ${n + 1}\n0000000000 65535 f \n`);
+    for (let i = 1; i <= n; i++) put(String(offsets[i]).padStart(10, '0') + ' 00000 n \n');
+    put(`trailer\n<< /Size ${n + 1} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF`);
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob(parts, { type: 'application/pdf' }));
+    a.download = 'images.pdf';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+  }
+  $('pdf').disabled = false;
+}
+$('pdf').onclick = makePdf;
+
+function add(list) {
+  files = [...list].filter(f => f.type.startsWith('image/'));
+  $('pdf').disabled = !files.length;
+  render();
+}
+
+$('file').onchange = e => add(e.target.files);
+$('quality').oninput = e => $('qv').textContent = e.target.value;
+['quality', 'format', 'maxw'].forEach(id => $(id).onchange = render);
+
+$('year').textContent = new Date().getFullYear();
+
+const titles = { compress: 'Make your images smaller', 'to-pdf': 'Turn images into a PDF', features: 'Features', privacy: 'Privacy' };
+function show(name) {
+  const view = titles[name] ? name : 'compress';
+  const tool = view === 'compress' || view === 'to-pdf';
+  $('tool').hidden = $('list').hidden = !tool;
+  $('features').hidden = view !== 'features';
+  $('privacy').hidden = view !== 'privacy';
+  document.body.classList.toggle('to-pdf', view === 'to-pdf');
+  $('title').textContent = titles[view];
+  document.querySelectorAll('nav a').forEach(a =>
+    a.hash === '#' + view ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  scrollTo({ top: 0, behavior: 'instant' });
+}
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  show(a.getAttribute('href').slice(1));
+}));
+show(location.hash.slice(1));
+
+const drop = $('drop');
+['dragenter', 'dragover'].forEach(n => drop.addEventListener(n, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(n => drop.addEventListener(n, e => { e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', e => add(e.dataTransfer.files));
+</script>
+</body>
+</html>
