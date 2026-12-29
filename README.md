@@ -1,6 +1,8 @@
 # Hi, I’m Ashok Sharma
 
-I’m a web developer based in Panchkula, India. I build WordPress sites and Shopify stores, from Figma layouts to product pages, custom themes and AJAX carts.
+I’m a web developer based in Panchkula, India. I turn Figma designs into responsive websites and online stores, build custom themes and develop PHP integrations.
+
+**PHP · WordPress · Shopify · Neto · Webflow · Shift4Shop · DecoNetwork · Wix**
 
 [Portfolio](https://ashoksharma.42web.io/) · [LinkedIn](https://www.linkedin.com/in/ashok-sharma-963503359/) · [Email](mailto:ashokkumar562002@gmail.com) · [Instagram](https://www.instagram.com/ashoksharma07_/)
 
@@ -24,7 +26,8 @@ I’m a web developer based in Panchkula, India. I build WordPress sites and Sho
 | --- | --- |
 | Frontend | HTML, CSS, JavaScript, jQuery, React |
 | Backend | PHP, MySQL, Node.js |
-| Other platforms | Drupal, Wix, Shift4Shop |
+| CMS & site builders | WordPress, Webflow, Wix, Drupal |
+| eCommerce | Shopify, WooCommerce, Neto, Shift4Shop, DecoNetwork |
 | Tools | Git, GitHub, VS Code, Figma |
 
 <!--START_SECTION:skills-->
