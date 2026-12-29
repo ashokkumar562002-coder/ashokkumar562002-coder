@@ -40,6 +40,7 @@ jobs:
             );
 
             const publicRepos = repos.filter(repo =>
+              !repo.private &&
               !repo.fork &&
               !repo.archived &&
               repo.name.toLowerCase() !== profileRepo.toLowerCase()
@@ -136,38 +137,19 @@ jobs:
               .sort((a, b) => b[1] - a[1])
               .slice(0, 10);
 
-            const fallbackLanguages = ['PHP', 'JavaScript', 'HTML', 'CSS', 'Liquid', 'SQL'];
             const skillsSection = topLanguages.length
-              ? topLanguages.map(([name]) =>
+              ? '### Languages in public projects\n\n' + topLanguages.map(([name]) =>
                   makeBadge(name, languageColors[name] || '555555')
                 ).join(' ')
-              : fallbackLanguages.map(name =>
-                  makeBadge(name, languageColors[name] || '555555')
-                ).join(' ') + '\n\n_Language statistics will update automatically when GitHub detects source code in your public repositories._';
+              : '';
 
-            const platformColors = {
-              'WordPress': '21759B',
-              'Shopify': '7AB55C',
-              'Webflow': '4353FF',
-              'WooCommerce': '96588A',
-              'Drupal': '0678BE',
-              'Wix': '000000',
-              'Neto / Maropost': '243B53',
-              'Shift4Shop': '263B80'
-            };
+            const platformsSection = detectedPlatforms.size
+              ? '**Platforms found in public projects**  \n' + [...detectedPlatforms].join(' · ')
+              : '';
 
-            const platformsSection = [...detectedPlatforms].length
-              ? [...detectedPlatforms].map(name =>
-                  makeBadge(name, platformColors[name])
-                ).join(' ')
-              : '_Platforms will appear when detected in repository names, descriptions or topics._';
-
-            const toolsSection = [...detectedTools].length
-              ? [...detectedTools].map(name => {
-                  const item = tools.find(tool => tool.name === name);
-                  return makeBadge(name, item.color);
-                }).join(' ')
-              : '_Development tools will appear when added as repository topics._';
+            const toolsSection = detectedTools.size
+              ? '**Tools tagged in public projects**  \n' + [...detectedTools].join(' · ')
+              : '';
 
             const latestProjects = publicRepos.slice(0, 5);
 
