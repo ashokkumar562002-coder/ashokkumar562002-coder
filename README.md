@@ -9,6 +9,8 @@ I’m a web developer based in Panchkula, India. I turn Figma designs into respo
 ## Latest projects
 
 <!--START_SECTION:projects-->
+- [**clearframe-retouch**](https://github.com/ashokkumar562002-coder/clearframe-retouch) — A private, browser-based image retouching workspace. Brush unwanted marks, compare the result, and export PNG, JPG or WebP.
+- [**pdf-forge**](https://github.com/ashokkumar562002-coder/pdf-forge) — Private, browser-based PDF tools for merging, splitting, converting, compressing and editing documents.
 - [**pixelshrink**](https://github.com/ashokkumar562002-coder/pixelshrink) — Private, browser-based image compression, conversion, resizing and editing toolkit.
 - [**csv-viewer-editor**](https://github.com/ashokkumar562002-coder/csv-viewer-editor) — A free online CSV Viewer & Editor to upload, view, search, sort, edit, and export CSV files as CSV or JSON directly in your browser. No signup or file upload to a server required.
 - [**Chrome-extension-to-download-all-page-images-videos-in-ZIP**](https://github.com/ashokkumar562002-coder/Chrome-extension-to-download-all-page-images-videos-in-ZIP) — Download all images & videos from any webpage as single files or ZIP — by Ashok Sharma
